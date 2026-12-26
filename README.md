@@ -288,7 +288,7 @@ Declare only what a plugin uses. Settings, storage, logging, commands, and high-
 - `files`: write new files through Save As on desktop or, after confirmation, to Downloads on Android 10 and later
 - `file-picker`: read one file chosen in the phone's document picker through `phoenix.pickFile()` (Rust: `file_picker`)
 - `messages`: reading and rewriting message and composer text through `messages`
-- `gateway-send`: changing or dropping the gateway frames the client sends, like presence and voice state, through `gateway.onSend`
+- `gateway-send`: changing or dropping the gateway frames the client sends, like presence and voice state, through `gateway.onSend`, and voice gateway frames through `gateway.onVoiceSend`
 - `global-shortcuts`: shortcuts pressed in any app through `ui.addGlobalShortcut`, and recording one with `ui.recordShortcut` while the plugin's settings page is open (Windows only)
 - `ipc`: offering services to other plugins and using theirs through `ipc`, under the id in the plugin's `// @id` line
 - `hooks`: host modules through `bridge` and the raw view tree. It includes the permissions above except `files`, `file-picker`, `global-shortcuts`, `links` and `ipc`.
